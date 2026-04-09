@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Gameworld</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #1b1b1b;
+            color: #fff;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #111;
+            padding: 10px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 50px;
+            height: 50px;
+            margin-right: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a.active {
+            color: #ff6600;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        h1, h2 {
+            color: #ff6600;
+        }
+
+        p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .news-item {
+            background: #222;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        .news-item img {
+            width: 100%;
+            max-width: 300px;
+            float: left;
+            margin-right: 15px;
+            border-radius: 8px;
+        }
+
+        .dynamic-text {
+            font-size: 24px;
+            color: #ff6600;
+            font-weight: bold;
+            transition: all 0.5s ease;
+        }
+
+        .dynamic-text:hover {
+            color: #00ffcc;
+            transform: rotate(10deg) scale(1.2);
+        }
+
+        footer {
+            background: #111;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            color: #888;
+        }
+
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <img src="logo.jpg" alt="Gameworld Logo">
+            <h1>Gameworld</h1>
+        </div>
+        <nav>
+            <a href="#home" class="active">Главная</a>
+            <a href="announcements.html" target="_blank">Анонсы</a>
+            <a href="reviews.html" target="_blank">Обзоры</a>
+            <a href="gallery.html" target="_blank">Галерея</a>
+        </nav>
+    </header>
+<section id="home">
+    <h2 class="dynamic-text">Добро пожаловать в Gameworld!</h2>
+<p>Ваш портал в мир игр: новости, обзоры и анонсы самых популярных игр. Здесь вы всегда найдёте свежие сведения о новых релизах, патчах и событиях из игровой индустрии.</p>
+<p>Используйте меню для навигации по сайту и открытия разделов с новостями, анонсами, обзорами и галереей. Мы стремимся предоставить интересный и полезный контент для всех игроков, будь вы фанатом RPG, шутеров или стратегий.</p>
+  <h2>Последние новости</h2>
+    <!-- Главные новости -->
+
+    <div class="news-item clearfix">
+        <img src="eldenring.jpg" alt="Elden Ring">
+        <h3>Elden Ring: новый патч</h3>
+        <p>В игре Elden Ring вышло обновление с новыми боссами и локациями. Игроки уже исследуют новые территории. 
+        Разработчики добавили уникальные квесты и редкие предметы, которые позволяют создавать новые комбинации снаряжения и заклинаний. 
+        Игровой мир стал ещё более живым благодаря улучшенной графике и динамической погоде. 
+        Кроме того, были исправлены баги предыдущих версий, что значительно улучшило стабильность и производительность игры. 
+        Фанаты активно делятся впечатлениями и тактиками прохождения в социальных сетях и на форумах.</p>
+        <a href="https://eldenring.com" target="_blank">Читать далее</a>
+    </div>
+
+    <div class="news-item clearfix">
+        <img src="gta6.jpg" alt="GTA 6">
+        <h3>GTA 6: первые детали релиза</h3>
+        <p>Rockstar Games объявила официальный анонс новой части культовой серии GTA. 
+        Появились первые подробности о городе, миссиях и персонажах. 
+        Игроков ждёт открытый мир с множеством интерактивных элементов и возможностью влиять на сюжет. 
+        Также компания пообещала улучшенную графику и более реалистичную физику транспорта. 
+        Фанаты активно обсуждают трейлеры и делятся теориями о сюжете в социальных сетях.</p>
+        <a href="https://www.rockstargames.com" target="_blank">Читать далее</a>
+    </div>
+
+    <div class="news-item clearfix">
+        <img src="witcher3.jpg" alt="The Witcher 3">
+        <h3>The Witcher 3: расширение мира</h3>
+        <p>Обзор обновлений The Witcher 3: новые квесты, улучшения графики и возможности для исследования открытого мира. 
+        Игроки могут встретить новых персонажей и принять участие в уникальных сюжетных событиях. 
+        Добавлены новые локации, тайники с сокровищами и редкие монстры для сражений. 
+        Геймплей стал ещё более разнообразным благодаря дополнительным навыкам и улучшенному интерфейсу. 
+        Сообщество игроков активно обсуждает стратегии боя и делится впечатлениями о новых возможностях.</p>
+        <a href="https://thewitcher.com" target="_blank">Читать далее</a>
+    </div>
+
+    <div class="news-item clearfix">
+        <img src="cyberpunk2077.jpg" alt="Cyberpunk 2077">
+        <h3>Cyberpunk 2077: обновления и патчи</h3>
+        <p>Подробный обзор Cyberpunk 2077 после выхода обновлений: новые квесты, исправления багов и улучшенный геймплей. 
+        Разработчики добавили новые транспортные средства и расширили возможности кастомизации персонажей. 
+        Были улучшены графика, освещение и анимации, что делает мир Night City ещё более реалистичным. 
+        Исправления багов позволили повысить стабильность игры на всех платформах. 
+        Игроки активно делятся опытом прохождения новых квестов и секретных локаций в онлайн-сообществах.</p>
+        <a href="https://www.cyberpunk.net" target="_blank">Читать далее</a>
+    </div>
+</section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        &copy; 2025 Gameworld. Все права защищены.
+    </footer>
+
+    <script>
+        // Активная ссылка меню
+        const links = document.querySelectorAll('nav a');
+        links.forEach(link => {
+            link.addEventListener('click', function() {
+                links.forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Динамический текст (смена цвета)
+        const dynamicText = document.querySelector('.dynamic-text');
+        setInterval(() => {
+            dynamicText.style.color = '#' + Math.floor(Math.random()*16777215).toString(16);
+        }, 2000);
+    </script>
+</body>
+</html>
